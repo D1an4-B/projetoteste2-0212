@@ -1,7 +1,4 @@
-<<<<<<< HEAD
-linha2 - branch funcionalidade1
-linha2 - branch funcionalidade1
-=======
-linha 1
-linha2 - branch funcionalidade2
->>>>>>> funcionalidade2
+Linha 1
+#Linha 2 Corrigida manualmente
+linha 2 - Branch Funcionalidade1
+linha 3 - Branch Funcionalidade2 # Corrigida após o conflito de merge
