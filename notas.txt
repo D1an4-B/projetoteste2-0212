@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 linha2 - branch funcionalidade1
 linha2 - branch funcionalidade1
+=======
+linha 1
+linha2 - branch funcionalidade2
+>>>>>>> funcionalidade2
